@@ -7,16 +7,17 @@ title: 도그이어 개인정보처리방침 · Dogear Privacy Policy
 시행일: 2026년 11월 27일
 
 도그이어(이하 "앱")는 회원가입·로그인 없이 쓰는 앱입니다. 찍은 사진과 접어둔 문장은 **이용자의 아이폰 안에만** 있고, 운영자는 이를 볼 수 없습니다.
-운영자가 직접 받는 개인정보는 이용자가 **스스로 보내는 문의 메일**뿐입니다. 이 방침은 「개인정보 보호법」 제30조에 따라 그 처리 내용을 알려 드립니다.
+운영자가 직접 받는 개인정보는 이용자가 **스스로 보내는 문의 메일**뿐입니다. 이용자가 허락한 경우에만, 이름 없는 **사용 통계(하루 합계)**를 받습니다. 이 방침은 「개인정보 보호법」 제30조에 따라 그 처리 내용을 알려 드립니다.
 
 ## 1. 처리하는 개인정보와 목적, 보유 기간
 
 | 언제 | 항목 | 목적 | 보유 기간 |
 |---|---|---|---|
 | 설정의 "의견 보내기" 또는 이메일로 문의할 때 | 이메일 주소, 문의 내용(이름 등 이용자가 직접 적은 내용 포함), 메일 아래에 저절로 적히는 앱 버전·iOS 버전·기기 모델(보내기 전에 지울 수 있음) | 문의 답변, 오류 확인과 수정 | 답변을 마친 뒤 **1년**, 그 뒤 지체 없이 삭제 |
+| 사용 통계를 허락했을 때 (첫 문장을 접은 뒤 한 번 묻고, 설정 › 사용 통계 보내기에서 언제든 끔) | 날짜, 앱 버전, 기능별 하루 사용 횟수(예: 일력 연 횟수, 문장을 접은 횟수, 위젯이 있는지). 기기·이용자를 알아볼 수 있는 값은 없음 | 어떤 기능을 많이 쓰는지 보고 앱을 고치기 | 날짜별 합계로만 보관하며 개인을 알아볼 수 없음. 보내기 전 숫자는 기기 안에 최대 2주, 끄면 즉시 삭제 |
 | 책을 검색할 때 | 검색어(책 제목·작가·출판사), 접속 IP 주소 | 검색 결과 보여 주기, 지나치게 잦은 요청 막기 | 검색어와 결과는 이용자와 연결하지 않고 **최대 6시간** 임시 보관(같은 검색을 빠르게 하기 위해). IP 주소는 **1분 동안 메모리에서 횟수만 세고** 저장하지 않음 |
 
-이 밖에는 어떤 개인정보도 수집하지 않습니다. 광고 식별자, 위치, 연락처, 사용 기록 분석 도구를 쓰지 않습니다.
+이 밖에는 어떤 개인정보도 수집하지 않습니다. 광고 식별자, 위치, 연락처, 외부 분석 도구(SDK)를 쓰지 않습니다.
 
 ## 2. 이용자의 아이폰 안에서만 처리하는 정보
 
@@ -41,10 +42,10 @@ title: 도그이어 개인정보처리방침 · Dogear Privacy Policy
 
 | 받는 곳 (나라) | 맡기는 일 | 옮겨지는 항목 | 언제·어떻게 | 보유 기간 |
 |---|---|---|---|---|
-| Cloudflare, Inc. (미국 · 이용자와 가까운 세계 각지 서버) | 책 검색 서버 운영 | 검색어, 접속 IP 주소 | 책을 검색할 때마다 네트워크로 | 1번 표와 같음 (IP는 저장하지 않음) |
+| Cloudflare, Inc. (미국 · 이용자와 가까운 세계 각지 서버) | 책 검색·사용 통계 서버 운영 | 검색어, 접속 IP 주소, 사용 통계(허락한 경우) | 책을 검색할 때마다 네트워크로 | 1번 표와 같음 (IP는 저장하지 않음) |
 | Google LLC (미국) · Gmail | 문의 메일 받기·보관 | 이메일 주소, 문의 내용, 앱·기기 정보 | 이용자가 메일을 보낼 때 | 1번 표와 같음 |
 
-책 검색창에 글자를 입력하지 않으면(예: 책을 꽂지 않고 미분류로 두면) 검색어와 IP 주소는 옮겨지지 않습니다.
+책 검색창에 글자를 입력하지 않으면(예: 책을 꽂지 않고 미분류로 두면) 검색어와 IP 주소는 옮겨지지 않습니다. 사용 통계는 허락하지 않거나 설정에서 끄면 보내지 않습니다.
 
 ## 5. 개인정보의 파기
 
@@ -65,7 +66,8 @@ title: 도그이어 개인정보처리방침 · Dogear Privacy Policy
 
 ## 8. 자동 수집 장치
 
-쿠키, 광고 식별자, 사용 기록 분석 도구를 설치하거나 운영하지 않습니다.
+쿠키, 광고 식별자, 외부 분석 도구(SDK)를 설치하거나 운영하지 않습니다.
+1번 표의 사용 통계는 이용자가 허락한 경우에만 앱이 기능별 하루 합계를 보내는 것이며, 설정 › 사용 통계 보내기에서 언제든 끌 수 있습니다(끄면 아직 보내지 않은 숫자도 기기에서 지웁니다).
 
 ## 9. 개인정보 보호책임자
 
@@ -93,16 +95,17 @@ title: 도그이어 개인정보처리방침 · Dogear Privacy Policy
 Effective date: November 27, 2026
 
 Dogear ("the app") works without an account. The photos you take and the lines you keep **stay on your iPhone**, and we can't see them.
-The only personal information we receive is **email you choose to send us**.
+The only personal information we receive is **email you choose to send us**. If you allow it, we also receive **anonymous usage statistics (daily totals)**.
 
 ## 1. What we process, why, and for how long
 
 | When | What | Why | How long |
 |---|---|---|---|
 | You send feedback from Settings or email us | Your email address, your message (including anything you write, such as your name), and the app version, iOS version and device model added to the bottom of the email (you can delete them before sending) | To reply and to find and fix problems | **1 year** after we reply, then deleted |
+| You allow usage statistics (asked once after your first dog-ear; turn off anytime in Settings › Share Usage Statistics) | Date, app version, and how many times each feature was used that day (e.g. opening Daily, dog-earing a line, whether a widget is on your home screen). Nothing that identifies you or your device | To see which features are used and improve the app | Kept only as anonymous daily totals. Unsent totals stay on your device for up to 2 weeks and are deleted when you turn this off |
 | You search for a book | Your search text (title, author or publisher) and your IP address | To show results and to prevent abuse | Searches and results may be cached for **up to 6 hours**, not linked to you. IP addresses are **counted in memory for one minute** and never stored |
 
-We collect nothing else. No advertising identifiers, location, contacts or analytics.
+We collect nothing else. No advertising identifiers, location, contacts or third-party analytics SDKs.
 
 ## 2. What stays on your iPhone
 
@@ -120,7 +123,7 @@ When you search for a book, **only the search text** is sent to Kakao Book Searc
 
 ## 4. Service providers and international transfers
 
-- **Cloudflare, Inc. (United States, with servers worldwide):** runs our book search server. Your search text and IP address pass through it each time you search. They are not stored (see section 1).
+- **Cloudflare, Inc. (United States, with servers worldwide):** runs our book search and usage statistics server. Your search text and IP address pass through it each time you search (not stored), and anonymous daily totals if you allow them (see section 1).
 - **Google LLC (United States), Gmail:** receives and stores feedback email.
 
 If you don't type in the book search (for example, you keep lines unsorted without a book), nothing is transferred.
