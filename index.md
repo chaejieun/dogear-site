@@ -7,6 +7,10 @@ title: 도그이어 · Dogear
 책을 읽다 찍은 페이지에서 문장을 접어 두면, 하루에 한 장씩 다시 찾아와요.
 *Lines That Find You — dog-ear lines from the books you read, and they come back to you, one page a day.*
 
+## 다운로드 · Download
+- [App Store에서 받기 · Download on the App Store](https://apps.apple.com/app/id6838742265)
+- iPhone 전용 · iPhone only
+
 ## 문의 · Support
 - 이메일 · Email: dogear.kr@gmail.com
 - 버그를 알려 주실 때는 아이폰 기종, iOS 버전, 어떤 화면에서 무엇을 했는지 적어 주시면 빨리 고칠 수 있어요.
